@@ -115,8 +115,8 @@ This skill is designed to showcase the autonomous companion capabilities of
 ## Installation & Setup in Gemini Agent Web
 
 > **Prerequisites:** Uploading or creating custom skills requires an eligible
-> Gemini Agent plan (e.g., Standard, Plus, Pay-as-you-go, Business, or Teams)
-> with **Skills** and **Connectors** enabled by your workspace administrator.
+> Gemini for Business plan
+> with **Skills** and **Connectors** enabled by your administrator.
 > For company-wide rollouts, a Gemini admin can tailor `SKILL.md` once and
 > publish it through admin-approved skill sharing so everyone, including
 > Frontline users who cannot upload custom skills directly, can run it.
