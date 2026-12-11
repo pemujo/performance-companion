@@ -1,10 +1,10 @@
-# Performance Review Companion (Demo)
+# Performance Review Companion (Demo created for Advent of Agents)
 
-### *Always-On Performance Review Companion for Gemini Agent Web*
+### *Always-On Performance Review Companion for [Gemini Agent](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)*
 
 > [!IMPORTANT] **DEMO ONLY: NOT AN OFFICIALLY SUPPORTED GOOGLE PRODUCT** \
 > This package is a technical demonstration and reference blueprint developed to
-> illustrate agentic workflow patterns in **Gemini Agent**. This is **not an
+> illustrate agentic workflow patterns in **[Gemini Agent](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)**. This is **not an
 > officially supported Google product**, nor is it an official human resources
 > or performance evaluation system.
 >
@@ -38,7 +38,7 @@ Dimension               | Standard One-Off Prompt / Chatbot    | Always-On Compa
 ## Target Application & Platform Capabilities
 
 This skill is designed to showcase the autonomous companion capabilities of
-**Gemini Agent on the web**:
+**Gemini Agent**:
 
 1. **Native Google Workspace Integration:** Connects directly to **Google
    Drive, Google Docs, Google Sheets, Google Slides, Gmail, and Google
@@ -112,10 +112,10 @@ This skill is designed to showcase the autonomous companion capabilities of
 
 ---
 
-## Installation & Setup in Gemini Agent Web
+## Setup in Gemini Agent
 
 > **Prerequisites:** Uploading or creating custom skills requires an eligible
-> Gemini for Business plan
+> Gemini Agent plan
 > with **Skills** and **Connectors** enabled by your administrator.
 > For company-wide rollouts, a Gemini admin can tailor `SKILL.md` once and
 > publish it through admin-approved skill sharing so everyone, including
@@ -172,7 +172,7 @@ review prompt (automatic triggering).
 The skill instructions are structured and tested around these core scenarios:
 * Role parity across **Engineering & Technical**, **Customer Solutions & Sales**,
   and **Product Strategy & Planning**
-* 100% verified clickable artifact links and verbatim metrics (`mock`, `test`,
+* Verified clickable artifact links and verbatim metrics (`mock`, `test`,
   `sandbox`, and `simulated` files strictly excluded)
 * Delivery Readiness classification (`Ready to Mark Complete`, `In Progress`,
   `Needs Attention`, `Completed`)
